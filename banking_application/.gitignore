@@ -1,0 +1,4 @@
+users.csv
+my_package1/customers/*.csv
+__pycache__/
+*.pyc
