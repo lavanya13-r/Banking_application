@@ -1,5 +1,5 @@
-from my_package1.sign_in import sign_in
-from my_package1.sign_up import sign_up
+from my_package1.signin import sign_in
+from my_package1.signup import sign_up
 
 def cust():
     while True:
